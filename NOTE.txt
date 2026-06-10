@@ -1,0 +1,8 @@
+database:
+1:Criar a base / abrir a conexão 
+2:Criar o cursor para a execução de funções
+3: fazer as alterações
+4: salvar as alterações
+5: Fechar a conexão
+
+

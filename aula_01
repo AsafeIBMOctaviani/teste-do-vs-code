@@ -1,0 +1,16 @@
+
+print(12,34,sep='',end='END NÃO PULA LINHA')
+print(56,78,sep='-')
+
+print("""Hello
+world
+!""")
+
+print("HELO WORLD!")
+print("HELO \nWORLD!")
+print("\"HELO \rWORLD!\"")
+print("Texto antes de \rTexto depois")
+print(r"Texto antes de \rTexto depois")
+
+# o \r simplesmente traz o cursor de volta ao começo da linha atual 
+# e tudo que for impresso depois dele substituirá o que já estava lá.
